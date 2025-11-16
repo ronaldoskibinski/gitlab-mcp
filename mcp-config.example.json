@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "gitlab": {
+      "command": "node",
+      "args": ["/caminho/absoluto/para/mcp/dist/servers/gitlab/index.js"],
+      "env": {
+        "GITLAB_TOKEN": "seu-token-aqui",
+        "GITLAB_URL": "https://gitlab.com"
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@attus/mcp-servers",
+  "version": "1.0.0",
+  "description": "MCP servers collection for Attus project",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "clean": "rm -rf dist",
+    "rebuild": "npm run clean && npm run build",
+    "start:gitlab": "dotenv -e .env -- node dist/servers/gitlab/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "gitlab",
+    "model-context-protocol"
+  ],
+  "author": "Attus Team",
+  "license": "MIT",
+  "dependencies": {
+    "@gitbeaker/rest": "^39.0.0",
+    "@modelcontextprotocol/sdk": "^0.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "dotenv-cli": "^11.0.0",
+    "typescript": "^5.3.0"
+  }
+}
